@@ -1,0 +1,1860 @@
+{
+  "createNewPasswordScreen": {
+    "image_ref": "createNewPasswordScreen.png",
+    "signature": {
+      "texts": [
+        "Creer nouveau mot de",
+        "passe",
+        "Choisissez un mot de passe solide pour",
+        "proteger votre compte.",
+        "Nouveau mot de passe",
+        "Confirmez le mot de passe",
+        "Reset Password ",
+        "Nouveau mot de passe ",
+        "Confirmez le mot de passe ",
+        "Back"
+      ],
+      "icon_count": 4
+    },
+    "actions": {
+      "Saisir le nouveau mot de passe": "Remplir le premier champ avec le nouveau mot de passe.",
+      "Confirmer le mot de passe": "Remplir le deuxième champ avec le même mot de passe pour le confirmer.",
+      "Reset Password": "Appuyer sur le bouton Reset Password, situé sous les deux champs, pour valider le nouveau mot de passe.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à la page précédente."
+    },
+    "navigation": {
+      "Reset Password": {
+        "position": "bouton sous les deux champs",
+        "vers": "PasswordModifiedScreen"
+      },
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "VerificationEmailScreen"
+      }
+    },
+    "description": "Création d'un nouveau mot de passe après la vérification du code : un champ pour le nouveau mot de passe, un champ pour le confirmer, puis le bouton Reset Password."
+  },
+  "TiktokHistoryScreen": {
+    "image_ref": "TiktokHistoryScreen.png",
+    "signature": {
+      "texts": [
+        "Tiktok History",
+        "Asma",
+        "80%",
+        "Regardez les videos que votre enfant regarde sur",
+        "TikTOK",
+        "htpps:/roblox.com",
+        "O5H 30 min",
+        "htpps:/roblox.com",
+        "05H 30 min",
+        "https://www.google.com/se",
+        "O5H 30 min",
+        "https://www.figma.com/",
+        "05H 30 min",
+        "https:/atures/",
+        "05H 30 min",
+        "https:/Snapshat",
+        "05H 30 min",
+        "May 25 Sun ",
+        "May 26 Mon ",
+        "May 24 Sat ",
+        "May 23 Fri ",
+        "May 27 Tue ",
+        "Next",
+        "Mute",
+        "Back",
+        "Forward",
+        "Next",
+        "Forward",
+        "Next",
+        "Forward"
+      ],
+      "icon_count": 14
+    },
+    "actions": {
+      "Consulter les dates": "Parcourir les dates en haut de la page pour choisir le jour à consulter.",
+      "Ouvrir un site de la liste": "Appuyer sur un lien de la liste : l'application ouvre la page du site ou de la vidéo concernée sur TikTok.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Historique TikTok : en haut les dates de visite, puis la liste des sites ou liens visités par l'enfant. Même structure que les autres pages d'historique."
+  },
+  "SecondSplashScreen": {
+    "image_ref": "SecondSplashScreen.png",
+    "signature": {
+      "texts": [
+        "Bed Time",
+        "21:00-8:00",
+        "Bed Time",
+        "21:00-8:00",
+        "Horaires respectes, nuits",
+        "tranquilles",
+        "Contunue ",
+        "Fri ",
+        "Sat ",
+        "Thu ",
+        "Sun ",
+        "Wed ",
+        "Wed ",
+        "Tue ",
+        "Tue ",
+        "Mon ",
+        "Mon ",
+        "Skip ",
+        "A user profile or account.",
+        "A user interface or account.",
+        "Tha",
+        "Light green",
+        "Black",
+        "Light green",
+        "Light green",
+        "Light green",
+        "Back"
+      ],
+      "icon_count": 21
+    },
+    "actions": {
+      "Continuer": "Appuyer sur le bouton pour passer à l'écran de présentation suivant. (Libellé « Continuer » ou « Commencer » : même action.)",
+      "Commencer": "Appuyer sur le bouton pour passer à l'écran de présentation suivant. (Libellé « Continuer » ou « Commencer » : même action.)",
+      "Skip": "Appuyer sur Skip pour passer directement à la dernière page de présentation (choix Parent ou Enfant).",
+      "Retour": "Appuyer sur Back pour revenir à l'écran de présentation précédent."
+    },
+    "navigation": {
+      "Continuer": {
+        "position": "bouton d'action principal de la page",
+        "vers": "ThirdScreenSplash"
+      },
+      "Commencer": {
+        "position": "bouton d'action principal de la page",
+        "vers": "ThirdScreenSplash"
+      },
+      "Skip": {
+        "position": "bouton Skip de la page",
+        "vers": "SixthSplashScreen"
+      },
+      "Back": {
+        "position": "bouton Back de la page",
+        "vers": "FirstSplashScreen"
+      }
+    },
+    "description": "Écran de présentation 2 : horaires de blocage (« Horaires respectés, nuits tranquilles »)."
+  },
+  "BlocageSitesWebScreen": {
+    "image_ref": "BlocageSitesWebScreen.png",
+    "signature": {
+      "texts": [
+        "Blocage de sites web",
+        "pourra plus acceder a ce site.",
+        "List bloc website",
+        "htpps:/roblox.com",
+        "https://www.google.com/se",
+        "https://www.figma.com/",
+        "https:/atures/",
+        "Ajouter un site a bloquer ",
+        "Microwave",
+        "Microwave",
+        "Microwave",
+        "Microwave",
+        "Back",
+        "Movies"
+      ],
+      "icon_count": 7
+    },
+    "actions": {
+      "Activer ou désactiver un site": "Utiliser le switch à côté du site : rouge = bloqué, vert = accessible immédiatement.",
+      "Ajouter un site à bloquer": "Appuyer sur « Ajouter un site à bloquer » pour saisir l'URL d'un site.",
+      "Retour": "Appuyer sur Back pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Ajouter un site à bloquer": {
+        "position": "bouton en bas de la liste",
+        "vers": "BlocageSitesScreen"
+      },
+      "Back": {
+        "position": "bouton Back",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Liste des sites web bloqués individuellement."
+  },
+  "ChatBotAIScreen": {
+    "image_ref": "ChatBotAIScreen.png",
+    "signature": {
+      "texts": [
+        "9:41",
+        "StarryAl bot",
+        "@Official",
+        "Some of the popular tourist",
+        "destinations in the United States are",
+        "as follows:",
+        "New York City is a must-visit, with its.",
+        "renowned Times Square, the Statue of.",
+        "Liberty standing tall in the harbor, and",
+        "the vast and beautiful Central Park..",
+        "Los Angeles attracts countless tourists",
+        "with the allure of Hollywood, where.",
+        "you can catch a glimpse of the glitz.",
+        "and glamour of the film industry, as.",
+        "well as the exciting Universal Studios..",
+        "San Francisco is known for the.",
+        "magnificent Golden Gate Bridge that.",
+        "spans the bay, the notorious Alcatraz.",
+        "Island, and its unique and charming.",
+        "neighborhoods.",
+        "Send message...",
+        "Help me customize a one-week fitness and diet weight loss plan.. ",
+        "+ ",
+        "What is the food in America. ",
+        "Tell me more. ",
+        "Copy",
+        "Share",
+        "Sound",
+        "Mic",
+        "Wi-Fi",
+        "Refresh",
+        "Back"
+      ],
+      "icon_count": 11
+    },
+    "actions": {
+      "Poser une question": "Écrire la question dans le champ de saisie en bas de la page.",
+      "Insérer une image": "Appuyer sur le bouton d'insertion d'image à côté du champ de saisie pour joindre une image.",
+      "Envoyer": "Appuyer sur la flèche d'envoi pour envoyer la question au chatbot."
+    },
+    "navigation": {},
+    "description": "Discussion entre l'utilisateur et le chatbot IA : zone de conversation, champ de saisie pour poser une question, bouton pour insérer une image et flèche pour envoyer.",
+    "note": "Bouton retour et autres icônes de la barre du bas à confirmer."
+  },
+  "ForgetPasswordScreen": {
+    "image_ref": "ForgetPasswordScreen.png",
+    "signature": {
+      "texts": [
+        "Mot de passe oublie ?.",
+        "Oups... mot de passe oublie ? Pas de",
+        "panique ! Entrez votre email et recuperez",
+        "Email Address",
+        "Envoyer le code ",
+        " elementary221b@gmail.co| ",
+        "Back"
+      ],
+      "icon_count": 3
+    },
+    "actions": {
+      "Saisir l'adresse email": "Remplir l'unique champ avec l'adresse email du compte.",
+      "Envoyer le code": "Appuyer sur « Envoyer le code » (sous le champ email) : un code OTP est envoyé par email à l'adresse saisie, puis on arrive à la page de vérification.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à l'écran de connexion."
+    },
+    "navigation": {
+      "Envoyer le code": {
+        "position": "bouton sous le champ email",
+        "vers": "VerificationEmailScreen"
+      },
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "SignInScreen"
+      }
+    },
+    "description": "Écran de mot de passe oublié : l'utilisateur saisit son adresse email pour recevoir un code OTP."
+  },
+  "IntroductionSplashPage": {
+    "image_ref": "IntroductionSplashPage.png",
+    "signature": {
+      "texts": [
+        "controle",
+        "parental",
+        "Une vraie",
+        "protection",
+        "En continuant, vous occeptez nos Conditions dutilisation e",
+        "notre Politique de confidentialite",
+        "Commencer ",
+        "Time Machine"
+      ],
+      "icon_count": 2
+    },
+    "actions": {
+      "Continuer": "Appuyer sur le bouton pour passer à l'écran de présentation suivant. (Libellé « Continuer » ou « Commencer » : même action.)",
+      "Commencer": "Appuyer sur le bouton pour passer à l'écran de présentation suivant. (Libellé « Continuer » ou « Commencer » : même action.)"
+    },
+    "navigation": {
+      "Continuer": {
+        "position": "bouton d'action principal de la page",
+        "vers": "FirstSplashScreen"
+      },
+      "Commencer": {
+        "position": "bouton d'action principal de la page",
+        "vers": "FirstSplashScreen"
+      }
+    },
+    "description": "Première page de présentation de l'application (splash d'introduction) avec les conditions d'utilisation."
+  },
+  "InstagramHistoriqueScreen": {
+    "image_ref": "InstagramHistoriqueScreen.png",
+    "signature": {
+      "texts": [
+        "Histoire Instagram",
+        "Asma",
+        "80%",
+        "Grace a cette fonctionnalite, vous pouvez voir",
+        "quels profils Instagram votre enfant a consultes.",
+        "Profil Instagram consulte.",
+        "Emana@sa",
+        "Rob\"e\\",
+        "https://www.figma.com/",
+        "05H 30 min",
+        "https:/atures/",
+        "05H 30 min",
+        "https:/Snapshat",
+        "05H 30 min",
+        "May 25 Sun ",
+        "May 24 Sat ",
+        "May 26 Mon ",
+        "May 23 Fri ",
+        "May 27 Tue ",
+        "Back",
+        "Movies",
+        "Forward",
+        "Next",
+        "Forward",
+        "Next",
+        "Next",
+        "Forward"
+      ],
+      "icon_count": 13
+    },
+    "actions": {
+      "Consulter les dates": "Parcourir les dates en haut de la page pour choisir le jour à consulter.",
+      "Ouvrir un site de la liste": "Appuyer sur un lien de la liste : l'application ouvre la page du profil Instagram concerné.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Historique Instagram : en haut les dates de visite, puis la liste des sites ou liens visités par l'enfant. Même structure que les autres pages d'historique."
+  },
+  "FifthsSplashScreen": {
+    "image_ref": "FifthsSplashScreen.jpeg",
+    "signature": {
+      "texts": [
+        "39%",
+        "Skip",
+        "YouTube, TikTok,",
+        "Instagram ... vous savez",
+        "Commencer- ",
+        "19:59 ",
+        "Back",
+        "Instagram",
+        "Podcast",
+        "39%",
+        "WiFi signal"
+      ],
+      "icon_count": 7
+    },
+    "actions": {
+      "Continuer": "Appuyer sur le bouton pour passer à l'écran de présentation suivant. (Libellé « Continuer » ou « Commencer » : même action.)",
+      "Commencer": "Appuyer sur le bouton pour passer à l'écran de présentation suivant. (Libellé « Continuer » ou « Commencer » : même action.)",
+      "Skip": "Appuyer sur Skip pour passer directement à la dernière page de présentation (choix Parent ou Enfant).",
+      "Retour": "Appuyer sur Back pour revenir à l'écran de présentation précédent."
+    },
+    "navigation": {
+      "Continuer": {
+        "position": "bouton d'action principal de la page",
+        "vers": "SixthSplashScreen"
+      },
+      "Commencer": {
+        "position": "bouton d'action principal de la page",
+        "vers": "SixthSplashScreen"
+      },
+      "Skip": {
+        "position": "bouton Skip de la page",
+        "vers": "SixthSplashScreen"
+      },
+      "Back": {
+        "position": "bouton Back de la page",
+        "vers": "ForthSplashScreen"
+      }
+    },
+    "description": "Écran de présentation 5 : contrôle des applications (YouTube, TikTok, Instagram)."
+  },
+  "YoutubeHistoryScreen": {
+    "image_ref": "YoutubeHistoryScreen.png",
+    "signature": {
+      "texts": [
+        "Youtube History",
+        "Asma",
+        "Regardez les videos que votre enfant regarde sur",
+        "YouTube",
+        "htpps:/roblox.com",
+        "O5H 30 min",
+        "htpps:/roblox.com",
+        "05H 30 min",
+        "https://www.google.com/se",
+        "05H 30 min",
+        "https://www.figma.com/",
+        "05H 30 min",
+        "https:/atures/",
+        "05H 30 min",
+        "https:/Snapshat",
+        "O5H 30 min",
+        "25 Sun ",
+        "May 24 ",
+        "May 26 Mon ",
+        "May 23 Fri ",
+        "27 ",
+        "Remove",
+        "Next",
+        "Back",
+        "Next",
+        "Next",
+        "Forward",
+        "Forward",
+        "Forward"
+      ],
+      "icon_count": 13
+    },
+    "actions": {
+      "Consulter les dates": "Parcourir les dates en haut de la page pour choisir le jour à consulter.",
+      "Ouvrir un site de la liste": "Appuyer sur un lien de la liste : l'application ouvre la page de la vidéo concernée sur YouTube.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Historique YouTube : en haut les dates de visite, puis la liste des sites ou liens visités par l'enfant. Même structure que les autres pages d'historique."
+  },
+  "WhatsAppChatScreen": {
+    "image_ref": "WhatsAppChatScreen.png",
+    "signature": {
+      "texts": [
+        "Historique WhatsAppe",
+        "I will write from Japan.",
+        "17:47",
+        "Good bye!",
+        "17:47 ",
+        "Fri, Jul 26",
+        "Good morning",
+        "10:10",
+        "Japan looks amazing!.",
+        "10:10 ",
+        "IMG_0475",
+        "2.4MB - png",
+        "1015",
+        "IMG_0481",
+        "2.8MB-png",
+        "10:15",
+        "I think top two are:.",
+        "Asma 80% ",
+        "IMG_0483 2.8MB-png ",
+        "What is the most popular meal in Japan? 11:45 ",
+        "Do you like it?. 11:45 ",
+        "Do you know what time is it? 11:40 ",
+        "Back",
+        "Left",
+        "M0,0L9,0 4.5,5z",
+        "Left"
+      ],
+      "icon_count": 10
+    },
+    "actions": {
+      "Lire la conversation": "Faire défiler pour lire les messages échangés.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à la liste des conversations."
+    },
+    "navigation": {
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "WhatsAppHistoriqueScreen"
+      }
+    },
+    "description": "Conversation WhatsApp de l'enfant avec la personne choisie dans l'historique."
+  },
+  "HomePageScreen": {
+    "image_ref": "HomePageScreen.png",
+    "signature": {
+      "texts": [
+        "Our features",
+        "One-way Audio",
+        "Colls & Messoges",
+        "odded todoy",
+        "Youtube app Control",
+        "TikTok app Control",
+        "L0 new coll(s) ond 12 messoges",
+        "Instgram app control",
+        "Web History",
+        "Rapport Activity",
+        "block website",
+        "new col(s) ond 12 messoges",
+        "Titoo ",
+        "Screen tine ",
+        "How to use Orange Kids ",
+        "eceive your gifrs! ( ",
+        "Adobe App",
+        "Strikethroughs",
+        "Scramethrought",
+        "Luncheon",
+        "Free web browser.",
+        "Teams",
+        "In-game currency",
+        "Bonsai",
+        "Share",
+        "Messaging",
+        "ProPro",
+        "Next",
+        "Next",
+        "Add new tab",
+        "Next",
+        "Next",
+        "Next",
+        "Next",
+        "Next",
+        "Forward",
+        "M0,0L9,0 4.5,5z"
+      ],
+      "icon_count": 25
+    },
+    "actions": {
+      "Ouvrir Screen Time Limit": "Appuyer sur la carte « Screen Time Limit » (ligne 1, colonne 1) : Gérer la limite de temps d'écran par jour.",
+      "Ouvrir Schedule Time": "Appuyer sur la carte « Schedule Time » (ligne 1, colonne 2) : Gérer les plages horaires de blocage.",
+      "Ouvrir Filtrage web": "Appuyer sur la carte « Filtrage web » (ligne 2, colonne 1) : Filtrer les catégories de sites dangereux.",
+      "Ouvrir Localisation en temps réel": "Appuyer sur la carte « Localisation en temps réel » (ligne 2, colonne 2) : Voir la position de l'enfant sur la carte.",
+      "Ouvrir Blocage application": "Appuyer sur la carte « Blocage application » (ligne 1, colonne 3) pour ouvrir le menu de blocage et de limitation des applications.",
+      "Ouvrir One-way Audio": "Appuyer sur le bouton « One-way Audio » dans la liste de boutons située sous la grille des cartes pour écouter l'environnement de l'enfant.",
+      "Ouvrir Voir appel et message": "Appuyer sur le bouton « Voir appel et message » dans la liste de boutons située sous la grille des cartes pour consulter les appels et messages de l'enfant.",
+      "Ouvrir Contrôle YouTube": "Appuyer sur le bouton « Contrôle YouTube » dans la liste de boutons située sous la grille des cartes pour voir l'historique YouTube de l'enfant.",
+      "Ouvrir Contrôle TikTok": "Appuyer sur le bouton « Contrôle TikTok » dans la liste de boutons située sous la grille des cartes pour voir l'historique TikTok de l'enfant.",
+      "Ouvrir Contrôle Instagram": "Appuyer sur le bouton « Contrôle Instagram » dans la liste de boutons située sous la grille des cartes pour voir l'historique Instagram de l'enfant.",
+      "Ouvrir Historique Web": "Appuyer sur le bouton « Historique Web » dans la liste de boutons située sous la grille des cartes pour voir l'historique de navigation web de l'enfant.",
+      "Ouvrir Rapport d'activité": "Appuyer sur le bouton « Rapport d'activité » dans la liste de boutons située sous la grille des cartes pour voir le rapport d'activité.",
+      "Ouvrir Historique de localisation": "Appuyer sur le bouton « Historique de localisation » dans la liste de boutons située sous la grille des cartes pour voir l'historique de localisation de l'enfant.",
+      "Ouvrir Bloquer des sites dangereux": "Appuyer sur le bouton « Bloquer des sites dangereux » dans la liste de boutons située sous la grille des cartes pour gérer la liste des sites bloqués.",
+      "Ouvrir le chatbot IA": "Appuyer sur l'icône du petit robot, 2e icône à partir de la gauche de la barre du bas, pour discuter avec l'assistant IA.",
+      "Ouvrir WhatsApp": "Appuyer sur l'icône WhatsApp, 4e icône de la barre du bas (juste après le bouton plus), pour voir l'historique WhatsApp de l'enfant.",
+      "Retour à l'accueil": "Appuyer sur l'icône maison, première icône à gauche de la barre du bas, pour revenir à l'accueil.",
+      "Ajouter un enfant": "Appuyer sur l'icône plus, au milieu de la barre du bas (3e icône), pour ajouter un enfant (page pas encore décrite).",
+      "Ouvrir le profil": "Appuyer sur l'icône de profil (deux personnes l'une derrière l'autre), dernière icône à droite de la barre du bas (page pas encore décrite).",
+      "Ouvrir Regarder le téléphone en direct": "Appuyer sur la carte « Regarder le téléphone en direct » (ligne 2, colonne 3) pour voir le téléphone de l'enfant et ses captures d'écran."
+    },
+    "navigation": {
+      "One-way Audio": {
+        "position": "bouton dans la liste sous la grille des cartes",
+        "vers": "OneWayAudioScreen"
+      },
+      "Screen Time Limit": {
+        "position": "carte ligne 1, colonne 1 de la grille",
+        "vers": "LimitTimeScreen"
+      },
+      "Schedule Time": {
+        "position": "carte ligne 1, colonne 2 de la grille",
+        "vers": "ScheduleTimeScreen"
+      },
+      "Filtrage web": {
+        "position": "carte ligne 2, colonne 1 de la grille",
+        "vers": "FiltringWebScreen"
+      },
+      "Localisation en temps réel": {
+        "position": "carte ligne 2, colonne 2 de la grille",
+        "vers": "LocattionInRealTimeScreen"
+      },
+      "Blocage application": {
+        "position": "carte ligne 1, colonne 3 de la grille",
+        "vers": "BlocLimitPageScreen"
+      },
+      "Voir appel et message": {
+        "position": "bouton dans la liste sous la grille des cartes",
+        "vers": "CallsMessagesScreen"
+      },
+      "Contrôle YouTube": {
+        "position": "bouton dans la liste sous la grille des cartes",
+        "vers": "YoutubeHistoryScreen"
+      },
+      "Contrôle TikTok": {
+        "position": "bouton dans la liste sous la grille des cartes",
+        "vers": "TiktokHistoryScreen"
+      },
+      "Contrôle Instagram": {
+        "position": "bouton dans la liste sous la grille des cartes",
+        "vers": "InstagramHistoriqueScreen"
+      },
+      "Historique Web": {
+        "position": "bouton dans la liste sous la grille des cartes",
+        "vers": "HistoriqueOfNavigationScreen"
+      },
+      "Rapport d'activité": {
+        "position": "bouton dans la liste sous la grille des cartes",
+        "vers": "RapportScreen"
+      },
+      "Historique de localisation": {
+        "position": "bouton dans la liste sous la grille des cartes",
+        "vers": "HistoriqueLocationScreen"
+      },
+      "Bloquer des sites dangereux": {
+        "position": "bouton dans la liste sous la grille des cartes",
+        "vers": "BlocageSitesWebScreen"
+      },
+      "Icône robot": {
+        "position": "barre de navigation du bas, 2e icône à partir de la gauche (petit robot)",
+        "vers": "ChatBotAIScreen"
+      },
+      "Icône WhatsApp": {
+        "position": "barre de navigation du bas, 4e icône à partir de la gauche (juste après le bouton plus)",
+        "vers": "WhatsAppHistoriqueScreen"
+      },
+      "Icône maison": {
+        "position": "barre de navigation du bas, 1re icône à gauche (maison)",
+        "vers": "HomePageScreen"
+      },
+      "Regarder le téléphone en direct": {
+        "position": "carte ligne 2, colonne 3 de la grille",
+        "vers": "ScreenShotScreen"
+      }
+    },
+    "description": "Écran d'accueil : grille de six cartes « Our features » (2 lignes, 3 colonnes), puis dessous une liste de boutons rectangulaires donnant accès à l'écoute, aux historiques, au rapport et au blocage de sites. Une barre de navigation en bas de 5 icônes, de gauche à droite : maison (accueil), petit robot (chatbot IA), plus au milieu (ajouter un enfant), WhatsApp, profil (deux personnes).",
+    "note": "Destinations de l'icône plus (ajouter un enfant) et de l'icône profil à compléter plus tard."
+  },
+  "SplashScreenYesIAM": {
+    "image_ref": "SplashScreenYesIAM.png",
+    "signature": {
+      "texts": [
+        "Votre enfant a de Ia.",
+        "chance de vous avoir.",
+        "Chaque instant en ligne peut cacher.",
+        "un danger... mais avec vous a ses",
+        "cotes, il est en securite.",
+        "son futur protege et serein.",
+        "Yes, I am! "
+      ],
+      "icon_count": 1
+    },
+    "actions": {
+      "Yes, I am!": "Appuyer sur le bouton « Yes, I am! » pour continuer."
+    },
+    "navigation": {
+      "Yes, I am!": {
+        "position": "bouton principal de la page",
+        "vers": "WithWithOutOrangeAppScreen"
+      }
+    },
+    "description": "Écran de confirmation avant de continuer : message de protection de l'enfant et bouton « Yes, I am! »."
+  },
+  "LocattionInRealTimeScreen": {
+    "image_ref": "LocattionInRealTimeScreen.png",
+    "signature": {
+      "texts": [
+        "Localisation en temps reel.",
+        "C Uptade location ",
+        "Asma ",
+        "The device is connected to location services Tunis, Arriana El Jadia Rue khayrin din bacha 2109 ",
+        "Online ",
+        "80% ",
+        "Back"
+      ],
+      "icon_count": 6
+    },
+    "actions": {
+      "Update location": "Appuyer sur « Update location » : l'adresse s'affiche et le marqueur de la carte est mis à jour.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Afficher la localisation actuelle de l'enfant sur une carte, avec son adresse.",
+    "note": "Un seul bouton d'action : Update location (rafraîchir la localisation)."
+  },
+  "ForthSplashScreen": {
+    "image_ref": "ForthSplashScreen.jpeg",
+    "signature": {
+      "texts": [
+        "Skip",
+        "Bed",
+        "tim",
+        "21:00",
+        "Mon",
+        "Wed",
+        "Horaires respectes,",
+        "nuits tranquilles",
+        "Commencer ",
+        "19:59 ",
+        "Back",
+        "Weather",
+        "39%"
+      ],
+      "icon_count": 5
+    },
+    "actions": {
+      "Continuer": "Appuyer sur le bouton pour passer à l'écran de présentation suivant. (Libellé « Continuer » ou « Commencer » : même action.)",
+      "Commencer": "Appuyer sur le bouton pour passer à l'écran de présentation suivant. (Libellé « Continuer » ou « Commencer » : même action.)",
+      "Skip": "Appuyer sur Skip pour passer directement à la dernière page de présentation (choix Parent ou Enfant).",
+      "Retour": "Appuyer sur Back pour revenir à l'écran de présentation précédent."
+    },
+    "navigation": {
+      "Continuer": {
+        "position": "bouton d'action principal de la page",
+        "vers": "FifthsSplashScreen"
+      },
+      "Commencer": {
+        "position": "bouton d'action principal de la page",
+        "vers": "FifthsSplashScreen"
+      },
+      "Skip": {
+        "position": "bouton Skip de la page",
+        "vers": "SixthSplashScreen"
+      },
+      "Back": {
+        "position": "bouton Back de la page",
+        "vers": "ThirdScreenSplash"
+      }
+    },
+    "description": "Écran de présentation 4 : horaires de blocage (« Horaires respectés, nuits tranquilles »)."
+  },
+  "LimitAppScreen": {
+    "image_ref": "LimitAppScreen.png",
+    "signature": {
+      "texts": [
+        "Asma",
+        "80%",
+        "WhatsApp",
+        "Bloquee",
+        "Youtube",
+        "Limitee",
+        "Tiktok",
+        "Autorisee",
+        "Facebook",
+        "Bloquee",
+        "Pubg",
+        "Autorisee",
+        "Snapshat",
+        "Limitee",
+        "Comment utiliser la fonction Limite de temps par application ",
+        "Limite de temps par application ",
+        "Back",
+        "Time",
+        "Next",
+        "Next",
+        "Forward",
+        "Forward",
+        "Forward",
+        "Next"
+      ],
+      "icon_count": 10
+    },
+    "actions": {
+      "Choisir une application": "Appuyer sur le nom ou l'icône de l'application, ou sur la flèche à droite, pour définir son blocage, sa limite ou son autorisation.",
+      "Retour": "Appuyer sur Back pour revenir au menu de blocage des applications."
+    },
+    "navigation": {
+      "Nom ou flèche de l'application": {
+        "position": "nom de l'application, icône ou flèche dirigée à droite",
+        "vers": "LimitTimeAppScreen"
+      },
+      "Back": {
+        "position": "bouton Back en haut à gauche",
+        "vers": "BlocLimitPageScreen"
+      }
+    },
+    "description": "Liste des applications de l'enfant. Sous le nom de chaque application, un sous-titre indique son état : Bloquée, Limitée (limitée avec une durée) ou Autorisée. Une application limitée affiche une horloge jaune à droite.",
+    "note": "Lien « Comment utiliser la fonction Limite de temps par application » à confirmer."
+  },
+  "WithWithOutOrangeAppScreen": {
+    "image_ref": "WithWithOutOrangeAppScreen.png",
+    "signature": {
+      "texts": [
+        "Rejoignez 2 millions de",
+        "parents attentionne",
+        "Avec OrangeKids :",
+        "XSans OrangeKids:",
+        "Favorisez un sommeil",
+        "Inquiet du temps",
+        "sain et une meilleure",
+        "concentration",
+        "Expose a des contenus",
+        " Protegez votre enfant",
+        "inappropries",
+        "des contenus",
+        "Vous ne savez pas ou il",
+        "dangereux",
+        "se trouve",
+        "Localisez votre enfant",
+        "Risque de dependance",
+        "en temps reel",
+        "aux ecrans",
+        " Difficulte a controler",
+        "les applications",
+        "utilisees",
+        "Continue "
+      ],
+      "icon_count": 2
+    },
+    "actions": {
+      "Continuer": "Appuyer sur Continuer pour arriver à la page d'accueil."
+    },
+    "navigation": {
+      "Continuer": {
+        "position": "bouton principal de la page",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Écran de présentation « avec / sans Orange Kids » avec un bouton Continuer."
+  },
+  "SixthSplashScreen": {
+    "image_ref": "SixthSplashScreen.jpeg",
+    "signature": {
+      "texts": [
+        "A qui est ce telephone ?",
+        "Continue ",
+        "Parent ",
+        "Enfant ",
+        "Back"
+      ],
+      "icon_count": 4
+    },
+    "actions": {
+      "Choisir Parent": "Sélectionner « Parent » si la personne qui utilise ce téléphone est le parent.",
+      "Choisir Enfant": "Sélectionner « Enfant » si la personne qui utilise ce téléphone est l'enfant.",
+      "Continuer": "Après avoir choisi Parent ou Enfant, appuyer sur Continuer pour ouvrir l'écran de connexion.",
+      "Retour": "Appuyer sur Back pour revenir à l'écran de présentation précédent."
+    },
+    "navigation": {
+      "Continuer": {
+        "position": "bouton Continuer en bas de la page, après le choix Parent ou Enfant",
+        "vers": "SignInScreen"
+      },
+      "Back": {
+        "position": "bouton Back de la page",
+        "vers": "FifthsSplashScreen"
+      }
+    },
+    "description": "Écran « À qui est ce téléphone ? » : l'utilisateur choisit son rôle, Parent ou Enfant, puis appuie sur Continuer."
+  },
+  "OneWayAudioScreen": {
+    "image_ref": "OneWayAudioScreen.png",
+    "signature": {
+      "texts": [
+        "One-way Audio",
+        "Asma",
+        "80%",
+        "micro du telephone de votre enfant.",
+        "Ecoutez en temps reel ce qui se passe autour de",
+        "00:03",
+        "Back"
+      ],
+      "icon_count": 2
+    },
+    "actions": {
+      "Démarrer l'écoute": "Appuyer sur le bouton de démarrage : le micro du téléphone de l'enfant est activé et l'écoute en temps réel commence.",
+      "Retour": "Appuyer sur Back pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Back": {
+        "position": "en haut à gauche",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Écran d'écoute à sens unique : active le micro du téléphone de l'enfant pour entendre en temps réel ce qui se passe autour de lui."
+  },
+  "BlocLimitPageScreen": {
+    "image_ref": "BlocLimitPageScreen.png",
+    "signature": {
+      "texts": [
+        "Asma",
+        "Pour bloquer ou limiter une application que.",
+        "votre enfant ne doit pas utiliser: cliquez sur",
+        "Limite de temps par",
+        "application",
+        "Applications autorisees",
+        "Comment bloquer et limiter. les applications ",
+        "Back",
+        "Mute",
+        "Forward",
+        "Forward",
+        "Next"
+      ],
+      "icon_count": 6
+    },
+    "actions": {
+      "Blocage application": "Appuyer sur « Blocage application » pour voir et bloquer les applications.",
+      "Limite de temps par application": "Appuyer sur « Limite de temps par application » pour définir une limite de temps pour chaque application.",
+      "Applications autorisées": "Bouton du menu « Applications autorisées » (page pas encore créée).",
+      "Retour": "Appuyer sur Back pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Blocage application": {
+        "position": "bouton du menu",
+        "vers": "BlocAppScreen"
+      },
+      "Back": {
+        "position": "bouton Back",
+        "vers": "HomePageScreen"
+      },
+      "Limite de temps par application": {
+        "position": "bouton du menu",
+        "vers": "LimitAppScreen"
+      }
+    },
+    "description": "Menu de gestion des applications : blocage, limite de temps par application, applications autorisées.",
+    "note": "Page de « Applications autorisées » pas encore spécifiée : à compléter plus tard."
+  },
+  "LimitTimeScreen": {
+    "image_ref": "LimitTimeScreen.png",
+    "signature": {
+      "texts": [
+        "Asma",
+        "80%",
+        "Definissez combien de temps votre enfant peut",
+        "utiliser son telephone chaque jour. Cliquez sur le",
+        "jour,",
+        "choisissez la duree maximale (ex. 2h).",
+        "Une fois le temps atteinte, le telephone se bloque",
+        "automatiquement.",
+        "Monday",
+        "1h 0m",
+        "Tuesday",
+        "1h 0m",
+        "Wednesday",
+        "1h 0m",
+        "Thursday",
+        "Friday",
+        "Close",
+        "Saturday",
+        "1h 0m",
+        "Sunday",
+        "Toggle",
+        "a user profile or account.",
+        "Oval",
+        "a user profile or account.",
+        "a button to start or start a process.",
+        "a button to close or close an item.",
+        "Oval",
+        "A user profile or account.",
+        "Back",
+        "Pencil",
+        "Pencil",
+        "Pencil",
+        "Mute",
+        "Pencil",
+        "Pencil",
+        "Pencil"
+      ],
+      "icon_count": 16
+    },
+    "actions": {
+      "Activer ou désactiver un jour": "Utiliser le switch à côté du jour pour activer ou désactiver sa limite de temps.",
+      "Modifier la durée d'un jour": "Appuyer sur le crayon à droite du jour pour choisir la durée d'utilisation autorisée.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Crayon": {
+        "position": "à droite de chaque jour",
+        "vers": "TimeLimitScreenEdit"
+      },
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Gérer la limite de temps d'écran pour chaque jour de la semaine (lundi à dimanche)."
+  },
+  "ThirdScreenSplash": {
+    "image_ref": "ThirdScreenSplash.jpeg",
+    "signature": {
+      "texts": [
+        "Skip",
+        "meme a distance",
+        "Commencer ",
+        "19:59 ",
+        "Back",
+        "Black",
+        "F&m (F&M)"
+      ],
+      "icon_count": 5
+    },
+    "actions": {
+      "Continuer": "Appuyer sur le bouton pour passer à l'écran de présentation suivant. (Libellé « Continuer » ou « Commencer » : même action.)",
+      "Commencer": "Appuyer sur le bouton pour passer à l'écran de présentation suivant. (Libellé « Continuer » ou « Commencer » : même action.)",
+      "Skip": "Appuyer sur Skip pour passer directement à la dernière page de présentation (choix Parent ou Enfant).",
+      "Retour": "Appuyer sur Back pour revenir à l'écran de présentation précédent."
+    },
+    "navigation": {
+      "Continuer": {
+        "position": "bouton d'action principal de la page",
+        "vers": "ForthSplashScreen"
+      },
+      "Commencer": {
+        "position": "bouton d'action principal de la page",
+        "vers": "ForthSplashScreen"
+      },
+      "Skip": {
+        "position": "bouton Skip de la page",
+        "vers": "SixthSplashScreen"
+      },
+      "Back": {
+        "position": "bouton Back de la page",
+        "vers": "SecondSplashScreen"
+      }
+    },
+    "description": "Écran de présentation 3 (« même à distance »)."
+  },
+  "PasswordModifiedScreen": {
+    "image_ref": "PasswordModifiedScreen.png",
+    "signature": {
+      "texts": [
+        "Mot de passe modifie!",
+        "Votre mot de passe a ete change",
+        "avec succes.",
+        "Back to Login",
+        "Undo"
+      ],
+      "icon_count": 1
+    },
+    "actions": {
+      "Back to Login": "Appuyer sur le bouton « Back to Login », situé sous le message, pour revenir à l'écran de connexion."
+    },
+    "navigation": {
+      "Back to Login": {
+        "position": "bouton sous le message de confirmation",
+        "vers": "SignInScreen"
+      }
+    },
+    "description": "Confirmation « Mot de passe modifié ! » : le mot de passe a été changé avec succès, avec un bouton pour revenir à la connexion."
+  },
+  "VerificationEmailScreen": {
+    "image_ref": "VerificationEmailScreen.png",
+    "signature": {
+      "texts": [
+        "Verification de",
+        "Veuillez saisir le code de verification que.",
+        "nous venons de vous envoyer par courriel.",
+        "Verifier ",
+        "2 ",
+        "5 ",
+        "5 ",
+        "Full screen mode.",
+        "Back"
+      ],
+      "icon_count": 6
+    },
+    "actions": {
+      "Saisir le code OTP": "Remplir les 4 champs avec les 4 chiffres du code OTP reçu par email après avoir appuyé sur « Envoyer le code ».",
+      "Vérifier": "Appuyer sur « Vérifier » pour valider le code.",
+      "Renvoyer le code": "Si le code n'est pas reçu, appuyer sur le bouton de renvoi situé après la phrase « Vous n'avez pas reçu le code ? », sous le bouton Vérifier.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à la page précédente."
+    },
+    "navigation": {
+      "Vérifier": {
+        "position": "bouton sous les 4 champs du code",
+        "vers": "createNewPasswordScreen"
+      },
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "ForgetPasswordScreen"
+      }
+    },
+    "description": "Vérification du code : l'utilisateur saisit le code OTP à 4 chiffres reçu par email après avoir appuyé sur « Envoyer le code ». Sous le bouton Vérifier, la phrase « Vous n'avez pas reçu le code ? » est suivie d'un bouton pour renvoyer le code.",
+    "note": "Libellé exact du bouton de renvoi (« Renvoyer » ?) et bouton Back à confirmer."
+  },
+  "WhatsAppHistoriqueScreen": {
+    "image_ref": "WhatsAppHistoriqueScreen .png",
+    "signature": {
+      "texts": [
+        "Historique WhatsApp",
+        "Asma",
+        "80%",
+        "Consultez les messages WhatsApp de votre",
+        "8/25/19",
+        "Bro, I have a good idea!",
+        "Karen Castillo",
+        "11/15/19",
+        "0:14",
+        "Maximillian Jacobson",
+        "10/30/19",
+        "8/25/19",
+        "Actually I wanted to check with you",
+        "about your online business plan on...",
+        "Maisy Humphrey",
+        "8/20/19",
+        " Welcome, to make design",
+        "process faster, look at Pixsellz",
+        "enfant Historique WhatsApp ",
+        "Karen Castillo 11/15/19 ",
+        "Bro, I have a good idea! Martha Craig 10/28/19 ",
+        "Tabitha Potter ",
+        "Tabitha Potter ",
+        "Photo ",
+        "a person with a necklace.",
+        "A video or painting application.",
+        "a person wearing a tie.",
+        "a user profile or account.",
+        "Dentist",
+        "Dentist",
+        "a person with a necklace.",
+        "Back",
+        "Mute"
+      ],
+      "icon_count": 15
+    },
+    "actions": {
+      "Ouvrir une conversation": "Appuyer sur une personne de la liste pour lire sa conversation avec l'enfant.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Personne de la liste": {
+        "position": "dans la liste des conversations",
+        "vers": "WhatsAppChatScreen"
+      },
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Historique WhatsApp : liste des conversations de l'enfant, avec les personnes qu'il a contactées.",
+    "note": "Accès depuis l'icône WhatsApp de la barre du bas."
+  },
+  "HistoriqueLocationScreen": {
+    "image_ref": "HistoriqueLocationScreen.png",
+    "signature": {
+      "texts": [
+        "Historique de localisation",
+        "Asma",
+        "80%",
+        "Tunis, Arriana El Jadia Rue khayrin din bacha",
+        "Tunis, Arriana El Jadia Rue khayrin din bacha",
+        "13:12",
+        "Tunis, Arriana El Jadia Rue khayrin din bacha",
+        "Today",
+        "02/02/2026",
+        "Up arrow",
+        "Location",
+        "Location",
+        "Location",
+        "Up arrow",
+        "Time or clock functionality.",
+        "Time",
+        "Back",
+        "a location marker.",
+        "Back",
+        "A messaging or chat application."
+      ],
+      "icon_count": 11
+    },
+    "actions": {
+      "Consulter l'historique": "Faire défiler la liste pour voir les lieux visités par l'enfant, avec date et heure.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à la localisation en temps réel."
+    },
+    "navigation": {
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "LocattionInRealTimeScreen"
+      }
+    },
+    "description": "Historique de localisation : liste des adresses où se trouvait l'enfant, avec la date et l'heure."
+  },
+  "BlocAppScreen": {
+    "image_ref": "BlocAppScreen.png",
+    "signature": {
+      "texts": [
+        "Asma",
+        "Bloquer toutes les applications",
+        "WhatsApp",
+        "Bloquee",
+        "Youtube",
+        "Bloquee",
+        "Facebook",
+        "Autorisee",
+        "Pubg",
+        "Bloquee",
+        "Snapshat",
+        "Autorisee",
+        "Tiktok Autorisee ",
+        "Indicator",
+        "Lock",
+        "Back",
+        "Toggle",
+        "Toggle",
+        "Mute",
+        "Lock",
+        "Lock",
+        "Indicator",
+        "Toggle",
+        "Toggle"
+      ],
+      "icon_count": 13
+    },
+    "actions": {
+      "Bloquer ou autoriser une application": "Appuyer sur l'icône de cadenas de l'application : rouge = bloquée, vert = autorisée (activée).",
+      "Retour": "Appuyer sur Back pour revenir au menu de blocage des applications."
+    },
+    "navigation": {
+      "Back": {
+        "position": "bouton Back",
+        "vers": "BlocLimitPageScreen"
+      }
+    },
+    "description": "Liste des applications de l'enfant (WhatsApp, YouTube, Facebook, PUBG, Snapchat, TikTok), bloquées ou autorisées."
+  },
+  "ScheduleTimeScreen": {
+    "image_ref": "ScheduleTimeScreen.png",
+    "signature": {
+      "texts": [
+        "Schedule Time",
+        "Online",
+        "80%",
+        "Ajouter un nouveau blocage.",
+        "Bed Time",
+        "21:00-8:00",
+        "Homework",
+        "21:00- 8:00",
+        "+ Ajouter un blocage horaire. ",
+        "Sat ",
+        "Fri ",
+        "Mon ",
+        "Tue ",
+        "Thu ",
+        "Sat ",
+        "Tue ",
+        "Wed ",
+        "Mon ",
+        "Sun ",
+        "Asma ",
+        "Wed ",
+        "Thu ",
+        "Sun ",
+        "Friday",
+        "Mold",
+        "a user profile or account.",
+        "Delete",
+        "Delete",
+        "Battery",
+        "Back",
+        "WiFi connectivity",
+        "Ribbon",
+        "a user profile or account."
+      ],
+      "icon_count": 26
+    },
+    "actions": {
+      "Activer ou désactiver une plage": "Utiliser le switch à côté de la plage horaire.",
+      "Supprimer une plage": "Appuyer sur la corbeille rose : la plage est supprimée sans demande de confirmation.",
+      "Choisir les jours": "Utiliser le sélecteur de jours de la plage horaire.",
+      "Add Blocking Schedule": "Appuyer sur « Add Blocking Schedule » pour créer une nouvelle plage horaire.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Add Blocking Schedule": {
+        "position": "bouton d'ajout de la page",
+        "vers": "ScheduleTimeCreate"
+      },
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Consulter et gérer les plages horaires de blocage (par exemple Bed Time, Homework).",
+    "note": "Il n'existe pas de fonction pour modifier une plage horaire existante : la supprimer et en créer une nouvelle."
+  },
+  "CallsMessagesScreen": {
+    "image_ref": "CallsMessagesScreen.png",
+    "signature": {
+      "texts": [
+        "Voir appels & messages.",
+        "Asma",
+        "80%",
+        "Controlez les appels recus et manques de votre",
+        "enfant",
+        "+2130092309203902",
+        "C05H 30 min",
+        "+2130092309203902",
+        "05H 30 min",
+        "May 24 Sat ",
+        "May 25 Sun ",
+        "May 26 Mon ",
+        "May 23 ",
+        "May 27 Tue ",
+        "+2130092309203902 C05H 30 min ",
+        "+2130092309203902 05H 30 min ",
+        "+2130092309203902 A05H 30 min ",
+        "+2130092309203902 C05H 30 min ",
+        "+2130092309203902 C05H 30 min ",
+        "Back",
+        "Mail",
+        "Mute",
+        "3, Forward"
+      ],
+      "icon_count": 14
+    },
+    "actions": {
+      "Consulter les dates": "Parcourir les dates en haut de la page pour choisir le jour des appels.",
+      "Ouvrir un numéro": "Appuyer sur un numéro de téléphone pour voir la liste des messages échangés par l'enfant avec ce numéro.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Numéro de téléphone": {
+        "position": "dans la liste des appels et messages",
+        "vers": "ChatPhoneScreen"
+      },
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Appels et messages de l'enfant : en haut les dates, puis la liste des appels et des messages effectués, par numéro de téléphone."
+  },
+  "LimitTimeAppScreen": {
+    "image_ref": "LimitTimeAppScreen.png",
+    "signature": {
+      "texts": [
+        "Limite de temps",
+        "par application",
+        "Asma",
+        "80%",
+        "automatiquement quand le temps est fini.",
+        "Selectionner les jours",
+        "Select Time limite",
+        "22 Hours",
+        "0 min",
+        "O Hours",
+        "0 min",
+        "O Hours",
+        "0 min",
+        "1 Hours",
+        "1 min",
+        "2 Hours",
+        "2 min",
+        "Enregistrer ",
+        "WhatsAppe ",
+        "Mo ",
+        "Annuler ",
+        "Sun ",
+        "Tue ",
+        "Wed ",
+        "Sat ",
+        "Thu ",
+        "Fri ",
+        "Back",
+        "Video"
+      ],
+      "icon_count": 12
+    },
+    "actions": {
+      "Sélectionner les jours": "Choisir dans le sélecteur de jours (lundi à dimanche) les jours où l'application est bloquée, autorisée ou limitée.",
+      "Sélectionner le temps": "Utiliser le sélecteur de temps pour choisir la durée limite : l'application se bloque automatiquement quand le temps est écoulé.",
+      "Enregistrer": "Appuyer sur Enregistrer : enregistre les modifications et revient à la liste des applications, où l'application apparaît avec le sous-titre « Limitée » et une horloge jaune à droite.",
+      "Annuler": "Appuyer sur Annuler : annule la modification et revient à la liste des applications.",
+      "Retour": "Appuyer sur Back pour revenir à la liste des applications."
+    },
+    "navigation": {
+      "Enregistrer": {
+        "position": "bouton Enregistrer",
+        "vers": "LimitAppScreen"
+      },
+      "Annuler": {
+        "position": "bouton Annuler",
+        "vers": "LimitAppScreen"
+      },
+      "Back": {
+        "position": "bouton Back en haut à gauche",
+        "vers": "LimitAppScreen"
+      }
+    },
+    "description": "Réglage de la limite de temps d'une application : un court paragraphe explicatif, le nom de l'application, un sélecteur de jours (lundi à dimanche) et un sélecteur de temps. L'application se bloque automatiquement quand le temps est fini."
+  },
+  "CreatePasswordScreen": {
+    "image_ref": "CreatePasswordScreen.png",
+    "signature": {
+      "texts": [
+        "Creez un mot de passe",
+        "pour proteger votre",
+        "enfant",
+        "Ce mot de passe est obligatoire pour",
+        "acceder a votre application.",
+        "Nouveau mot de passe",
+        "Confirmez le mot de passe",
+        "Reset Password  ",
+        "Nouveau mot de passe ",
+        "Confirmez le mot de passe ",
+        "Back"
+      ],
+      "icon_count": 4
+    },
+    "actions": {
+      "Saisir le nouveau mot de passe": "Remplir le premier champ pour créer le mot de passe.",
+      "Confirmer le mot de passe": "Remplir le deuxième champ avec le même mot de passe pour le confirmer.",
+      "Reset Password": "Appuyer sur le bouton Reset Password pour valider le mot de passe.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à la page précédente."
+    },
+    "navigation": {
+      "Reset Password": {
+        "position": "bouton sous les deux champs",
+        "vers": "SplashScreenYesIAM"
+      },
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "SignUpScreen"
+      }
+    },
+    "description": "Écran de création du mot de passe : nouveau mot de passe et confirmation, puis bouton Reset Password."
+  },
+  "HistoriqueOfNavigationScreen": {
+    "image_ref": "HistoriqueOfNavigationScreen.png",
+    "signature": {
+      "texts": [
+        "Historique de navigation.",
+        "Asma",
+        "Voir les sites web visites sur Google, Chrome, Bing..",
+        "meme en prive",
+        "htpps:/roblox.com",
+        "htpps:/roblox.com",
+        "https://www.google.com/se",
+        "https://www.figma.com/",
+        "https:/Snapshat",
+        "May 25 Sun ",
+        "May 24 ",
+        "May 26 Mon ",
+        "May 23 Fri ",
+        "27 Tue ",
+        "https:/atures/ ",
+        "Back",
+        "Mute",
+        "Google Chrome",
+        "Next",
+        "Forward",
+        "Forward",
+        "Next",
+        "Forward"
+      ],
+      "icon_count": 15
+    },
+    "actions": {
+      "Consulter les dates": "Parcourir les dates en haut de la page pour choisir le jour à consulter.",
+      "Ouvrir un site de la liste": "Appuyer sur un lien de la liste : l'application ouvre la page du site web ou de la recherche concernée.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Historique de navigation : en haut les dates de visite, puis la liste des sites ou liens visités par l'enfant. Même structure que les autres pages d'historique."
+  },
+  "FiltringWebScreen": {
+    "image_ref": "FiltringWebScreen.png",
+    "signature": {
+      "texts": [
+        "FiltrageWeb",
+        "Asma",
+        " 80%",
+        "Cliquez sur le cadenas rouge",
+        "pour bloquer",
+        "tous les sites et mots-cles de pornographie, drogue",
+        "et violence... sur Google, Bing, Yahoo.. meme en",
+        "navigation privee.",
+        "Pornography",
+        "Terrorism",
+        "Violence",
+        "Gambling",
+        "Bullying",
+        "Alcohol ",
+        "a stop or cancel action.",
+        "A user profile or account.",
+        "a notification or alert.",
+        "Back",
+        "Battery",
+        "Oval",
+        "a notification or alert.",
+        "a button to close or close an item."
+      ],
+      "icon_count": 9
+    },
+    "actions": {
+      "Bloquer ou autoriser une catégorie": "Appuyer sur le switch de la catégorie : rouge = bloquée, vert = accessible.",
+      "Retour": "Appuyer sur la flèche de retour pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Filtrer les catégories de sites dangereux : Pornography, Terrorism, Violence, Alcohol, Gambling, Bullying. On y accède depuis la carte « Filtrage web » de l'accueil."
+  },
+  "FirstSplashScreen": {
+    "image_ref": "FirstSplashScreen.png",
+    "signature": {
+      "texts": [
+        "3h 15m",
+        "3h",
+        "2h",
+        "1h",
+        "Ecrans sous controle,",
+        "enfants heureux",
+        "Contunue - ",
+        "Skip ",
+        "Back",
+        "Light green"
+      ],
+      "icon_count": 4
+    },
+    "actions": {
+      "Continuer": "Appuyer sur le bouton pour passer à l'écran de présentation suivant. (Libellé « Continuer » ou « Commencer » : même action.)",
+      "Commencer": "Appuyer sur le bouton pour passer à l'écran de présentation suivant. (Libellé « Continuer » ou « Commencer » : même action.)",
+      "Skip": "Appuyer sur Skip pour passer directement à la dernière page de présentation (choix Parent ou Enfant).",
+      "Retour": "Appuyer sur Back pour revenir à l'écran de présentation précédent."
+    },
+    "navigation": {
+      "Continuer": {
+        "position": "bouton d'action principal de la page",
+        "vers": "SecondSplashScreen"
+      },
+      "Commencer": {
+        "position": "bouton d'action principal de la page",
+        "vers": "SecondSplashScreen"
+      },
+      "Skip": {
+        "position": "bouton Skip de la page",
+        "vers": "SixthSplashScreen"
+      },
+      "Back": {
+        "position": "bouton Back de la page",
+        "vers": "IntroductionSplashPage"
+      }
+    },
+    "description": "Écran de présentation 1 : limitation du temps d'écran (« Écrans sous contrôle, enfants heureux »)."
+  },
+  "TimeLimitScreenEdit": {
+    "image_ref": "TimeLimitScreenEdit.png",
+    "signature": {
+      "texts": [
+        "Asma",
+        " 80% ",
+        "This productive tool is designed to help",
+        "you better manage your task",
+        "22 Hours",
+        "0 min",
+        "O Hours",
+        "0 min",
+        "0 Hours",
+        "0 min",
+        "1 Hours",
+        "1 min",
+        "2 Hours",
+        "2 min",
+        "Enregistrer ",
+        "Annuler ",
+        "project-wise conveniently! Combien de temps votre enfant peut-il utliser son telephone ? ",
+        "Back"
+      ],
+      "icon_count": 4
+    },
+    "actions": {
+      "Choisir la durée": "Utiliser le sélecteur pour choisir la durée autorisée.",
+      "Save": "Appuyer sur Save : enregistre la durée, revient à la limite de temps et met à jour la durée affichée.",
+      "Cancel": "Appuyer sur Cancel : revient à la limite de temps sans changement (le temps n'est pas configuré)."
+    },
+    "navigation": {
+      "Save": {
+        "position": "bouton Save",
+        "vers": "LimitTimeScreen"
+      },
+      "Cancel": {
+        "position": "bouton Cancel",
+        "vers": "LimitTimeScreen"
+      }
+    },
+    "description": "Modifier la durée d'utilisation autorisée pour un jour (« How long can your child use their phone? »)."
+  },
+  "ChatPhoneScreen": {
+    "image_ref": "ChatPhoneScreen.png",
+    "signature": {
+      "texts": [
+        "Asma",
+        "Controlez les appels recus et manques de votre",
+        "enfant",
+        "+2130092309203902",
+        "Yesterday 9:41",
+        "Travaillez vite et mieux avec Brevo.",
+        "Al.Optimisez chaque campagne:",
+        "recommandations de produits",
+        "ideales, insights sur les leviers de.",
+        "performance et plus.",
+        "Hi Kelly! SAPNSSSSSSSSSSSSSSSSSS SASASSSSSSSSSSSSSSSSAS SASARFDAFAFAFAF FAFAFAFAFAFFFFFFFFFFFFFF FAFAARA2RTAKTJKGZVNKZSGNVC ",
+        "Voir appels & messages ",
+        "Hi Kelly! SA?NSSSSSSSSSSSSSSSSSS SASASSSSSSSSSSSSSSSSAS SASARFDAFAFAFAF FAFAFAFAFAFFFFFFFFFFFFFF FAFAARA2RTAKTJKGZVNKZSGNVC ",
+        "80% ",
+        "Back",
+        "a person holding a phone.",
+        "Mail"
+      ],
+      "icon_count": 7
+    },
+    "actions": {
+      "Lire les messages": "Faire défiler la liste pour lire les messages échangés avec ce numéro."
+    },
+    "navigation": {},
+    "description": "Liste des messages échangés par l'enfant avec le numéro de téléphone choisi.",
+    "note": "Bouton Back à confirmer."
+  },
+  "SignInScreen": {
+    "image_ref": "SignInScreen.png",
+    "signature": {
+      "texts": [
+        "Adresse email",
+        " elementary221b@gmail.co|",
+        "Mot de passe",
+        "Se connecter ",
+        "Mot de passe oublie ",
+        "Back",
+        "Go to Google",
+        "Taste",
+        "Target",
+        "Toggle"
+      ],
+      "icon_count": 7
+    },
+    "actions": {
+      "Saisir l'adresse email": "Remplir le premier champ avec l'adresse email du compte.",
+      "Saisir le mot de passe": "Remplir le deuxième champ avec le mot de passe du compte.",
+      "Se connecter": "Remplir d'abord l'adresse email et le mot de passe, puis appuyer sur « Se connecter » : mène directement à la page d'accueil.",
+      "Connexion avec Google": "Logo Google/Gmail pour se connecter avec un compte Gmail (interface pas encore créée).",
+      "Inscrivez-vous": "Appuyer sur le texte bleu « Inscrivez-vous » pour créer un nouveau compte (sign-up).",
+      "Mot de passe oublié": "Appuyer sur le texte bleu « Mot de passe oublié » pour récupérer son mot de passe.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à la page précédente."
+    },
+    "navigation": {
+      "Inscrivez-vous": {
+        "position": "texte bleu en gras sur la page",
+        "vers": "SignUpScreen"
+      },
+      "Mot de passe oublié": {
+        "position": "texte bleu en gras sur la page",
+        "vers": "ForgetPasswordScreen"
+      },
+      "Flèche retour": {
+        "position": "en haut à gauche",
+        "vers": "SixthSplashScreen"
+      },
+      "Se connecter": {
+        "position": "bouton principal sous les deux champs",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Écran de connexion : l'utilisateur saisit son adresse email et son mot de passe, ou se connecte avec Google. Il peut aussi aller vers l'inscription ou le mot de passe oublié."
+  },
+  "ScheduleTimeCreate": {
+    "image_ref": "ScheduleTimeCreate.png",
+    "signature": {
+      "texts": [
+        "Schedule Time",
+        "Donnez un nom au blocage, choisissez les heures de",
+        "debut et de fin, selectionnez les jours, puis.",
+        "enregistrez pour verrouiller automatiquement le.",
+        "telephone.",
+        "Nom du blocage*",
+        "Debut du blocage",
+        "Terminer le blocage",
+        "O 21: 00 PM",
+        "08:00AM",
+        "Selectionner les jours",
+        "Nom du blocage  tapez ici. ",
+        "Enregistrer ",
+        "Annuler ",
+        "Asma ",
+        "Sat ",
+        "Fri ",
+        "Mon ",
+        "Thu ",
+        "Sun ",
+        "Wed ",
+        "Tue ",
+        "Time",
+        "Time",
+        "Forward",
+        "Back",
+        "Officeline",
+        "Ribbon"
+      ],
+      "icon_count": 17
+    },
+    "actions": {
+      "Saisir le nom": "Remplir le champ du nom de la plage horaire.",
+      "Choisir l'heure de début": "Utiliser le sélecteur de l'heure de début.",
+      "Choisir l'heure de fin": "Utiliser le sélecteur de l'heure de fin.",
+      "Choisir les jours": "Sélectionner les jours concernés dans le sélecteur horizontal.",
+      "Save": "Appuyer sur Save : enregistre la plage et revient à la liste des horaires de blocage.",
+      "Cancel": "Appuyer sur Cancel : annule la création sans enregistrer les modifications et revient à la liste des horaires."
+    },
+    "navigation": {
+      "Save": {
+        "position": "bouton Save",
+        "vers": "ScheduleTimeScreen"
+      },
+      "Cancel": {
+        "position": "bouton Cancel",
+        "vers": "ScheduleTimeScreen"
+      }
+    },
+    "description": "Créer une nouvelle plage horaire de blocage."
+  },
+  "BlocageSitesScreen": {
+    "image_ref": "BlocageSitesScreen.png",
+    "signature": {
+      "texts": [
+        "Blocage de sites",
+        "Asma",
+        "souhaitez bloquer ici",
+        "Url du site web ",
+        "Enregistrer ",
+        "Annuler ",
+        "80% ",
+        "URL du site* ",
+        "Back",
+        "M0,0L9,0 4.5,5z"
+      ],
+      "icon_count": 7
+    },
+    "actions": {
+      "Saisir l'URL": "Remplir le champ avec l'URL du site à bloquer.",
+      "Enregistrer": "Appuyer sur Enregistrer : l'URL est enregistrée, on revient à la liste et le site est ajouté.",
+      "Annuler": "Appuyer sur Annuler : revient à la liste sans ajouter le site."
+    },
+    "navigation": {
+      "Enregistrer": {
+        "position": "bouton Enregistrer",
+        "vers": "BlocageSitesWebScreen"
+      },
+      "Annuler": {
+        "position": "bouton Annuler",
+        "vers": "BlocageSitesWebScreen"
+      },
+      "Back": {
+        "position": "bouton Back",
+        "vers": "BlocageSitesWebScreen"
+      }
+    },
+    "description": "Formulaire pour ajouter l'URL d'un site à bloquer."
+  },
+  "RapportScreen": {
+    "image_ref": "RapportScreen.png",
+    "signature": {
+      "texts": [
+        "Rapport",
+        "Asma",
+        "80%",
+        "1 h 15 min",
+        "Tiktok",
+        "1 H : 30 min",
+        "Snapshat 1 H: 30 min ",
+        "Fri ",
+        "WhatsApp 1 H : 30 min ",
+        "Youtube ",
+        "Thu ",
+        "Mon ",
+        "Sun",
+        "Set",
+        "Back",
+        "Word",
+        "More",
+        "Tub"
+      ],
+      "icon_count": 12
+    },
+    "actions": {
+      "Consulter le rapport": "Consulter le temps passé sur chaque application et par jour.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "HomePageScreen"
+      }
+    },
+    "description": "Rapport d'activité : temps passé par l'enfant sur les applications (TikTok, Snapchat, WhatsApp, YouTube) selon les jours."
+  },
+  "SignUpScreen": {
+    "image_ref": null,
+    "description": "Écran d'inscription à trois champs (nom, nom complet, numéro de téléphone), puis bouton Continuer.",
+    "signature": {
+      "texts": [],
+      "icon_count": 0
+    },
+    "actions": {
+      "Saisir le nom": "Remplir le premier champ (nom).",
+      "Saisir le nom complet": "Remplir le deuxième champ (nom complet).",
+      "Saisir le numéro de téléphone": "Remplir le troisième champ (numéro de téléphone).",
+      "Continuer": "Après avoir rempli les trois champs, appuyer sur Continuer pour créer le mot de passe.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à la page précédente."
+    },
+    "navigation": {
+      "Continuer": {
+        "position": "bouton Continuer sous les champs",
+        "vers": "CreatePasswordScreen"
+      },
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "SignInScreen"
+      }
+    },
+    "note": "Capture et signature à ajouter. Libellés exacts des deux premiers champs à confirmer."
+  },
+  "ScreenShotScreen": {
+    "image_ref": "ScreenShotScreen.jpeg",
+    "signature": {
+      "texts": [
+        "Screenshot",
+        "Asma",
+        "80%",
+        "Recent captures",
+        "Project Alpha",
+        "Project Beta",
+        "10:30",
+        "09:15",
+        "Today",
+        "Today",
+        "Project Gamma",
+        "Project Delta",
+        "Yesterday",
+        "Mar 13",
+        "Yesterday",
+        "Mar 13",
+        "Take a screenshot",
+        "+ ",
+        "See all ",
+        "Add new tab",
+        "Rea",
+        "Uncomm&ent",
+        "At&t",
+        "Video",
+        "Groups",
+        "Ribbon",
+        "Back",
+        "WhatsApp",
+        "30%",
+        "Podcasts"
+      ],
+      "icon_count": 13
+    },
+    "description": "Écran « Screenshot » : le parent prend des captures d'écran du téléphone de l'enfant. Les captures prises sont listées sous « Recent captures ». Un texte cliquable « See all » permet de voir toutes les captures.",
+    "actions": {
+      "Take a screenshot": "Appuyer sur le bouton « Take a screenshot » pour prendre une capture d'écran du téléphone de l'enfant : la capture est ajoutée à la liste « Recent captures ».",
+      "See all": "Appuyer sur le texte cliquable « See all » : la liste s'étend sur la même page pour afficher toutes les captures d'écran.",
+      "Ouvrir une capture": "Appuyer sur une capture de la liste pour l'afficher en grand. Appuyer sur la croix pour la fermer.",
+      "Retour": "Appuyer sur la flèche retour pour revenir à l'accueil."
+    },
+    "navigation": {
+      "Flèche retour": {
+        "position": "flèche retour en haut à gauche",
+        "vers": "HomePageScreen"
+      }
+    }
+  }
+}
